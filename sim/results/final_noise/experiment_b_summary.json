@@ -1,0 +1,94 @@
+{
+  "name": "experiment_b",
+  "benchmark": "oscillator",
+  "method": "proposed",
+  "trials": 1,
+  "steps": 64,
+  "N": 5,
+  "alpha": 0.2,
+  "eta": 0.04,
+  "Pmax": 5,
+  "Bmax": 9,
+  "strict": true,
+  "soft_fallback": false,
+  "bound": 0.175943826497554,
+  "shifted_trials": 61,
+  "shifted_full_pct": 98.36065573770492,
+  "windows": 60,
+  "eligible_windows": 58,
+  "joint_safe_pct": 100.0,
+  "full_start_joint_safe_pct": 100.0,
+  "input_violation_pct": 0.0,
+  "full_pct": 96.875,
+  "backup_pct": 3.125,
+  "max_J_increase": -1.1770907100328511e-45,
+  "max_average_bound_excess": -0.3063679203029206,
+  "tail_length": 16,
+  "tail_max": 0.0001186256455213446,
+  "tail_mean": 1.7517745259750954e-05,
+  "tail_std": 3.266515308564006e-05,
+  "tail_max_bound_ratio": 0.0006742245402000152,
+  "tail_mean_bound_ratio": 9.956442126143306e-05,
+  "tail_nonzero_disturbances": [
+    13
+  ],
+  "backup_episodes": [
+    {
+      "trial": 0,
+      "trigger": 1,
+      "recovery": 3,
+      "steps": 2
+    }
+  ],
+  "all_recovery_within_N_minus_1": true,
+  "rmse": 0.17259718499297208,
+  "stage": 0.02278541337729285,
+  "solver_avg": 3.3708703125,
+  "decision_avg": 37.45745937567335,
+  "decision_p95": 70.97891501471167,
+  "avg_iters": 1.015625,
+  "compile_ms": [
+    228.24659998877905
+  ],
+  "dpp": true,
+  "seed_metadata": [
+    {
+      "trial": 0,
+      "initial": [
+        0.5414784635642048,
+        0.8987019812530452
+      ],
+      "seed": [
+        943317,
+        0
+      ],
+      "initial_stratum": "archived_endpoint_stress",
+      "initial_direct_seed": true,
+      "original_seed_controls": [
+        [
+          -0.4805818340796445
+        ],
+        [
+          -0.09267042057013844
+        ],
+        [
+          0.05682238056073649
+        ],
+        [
+          0.10135496998983215
+        ],
+        [
+          -0.022840216576688943
+        ]
+      ]
+    }
+  ],
+  "trigger": 1,
+  "recovery": 3,
+  "elapsed_steps": 2,
+  "limit": 4,
+  "first_measured_error": 0.01913161864233919,
+  "first_mixed_radius": 0.0176896110126916,
+  "first_support_radius": 0.05386157321467896,
+  "post_impulse_nonzero": 45
+}

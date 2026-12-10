@@ -1,0 +1,23 @@
+{
+  "design_inches": [
+    3.5,
+    2.75
+  ],
+  "dpi": 300,
+  "png_px": [
+    1060,
+    853
+  ],
+  "pdf_inches": [
+    3.53666008843316,
+    2.844996770222982
+  ],
+  "text_bounds_errors": 0,
+  "legend_data_overlaps": 0,
+  "legends": 1,
+  "legend_title_overlaps": 0,
+  "pdf_file": "fig3_closed_loop_phase.pdf",
+  "embedded_rasters": 0,
+  "vector_paths": 86,
+  "unicode_replacement": false
+}

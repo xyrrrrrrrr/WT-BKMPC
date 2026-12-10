@@ -1,0 +1,42 @@
+{
+  "trigger": 1,
+  "recovery": 3,
+  "elapsed_steps": 2,
+  "limit": 4,
+  "zero_input_violations": true,
+  "max_J_increase": -7.90799297902868e-43,
+  "max_avg_excess": -0.29626941540737567,
+  "bound": 0.175943826497554,
+  "tail_max": 1.8699584499067822e-11,
+  "tail_length": 15,
+  "first_measured_error": 0.01913161864233919,
+  "first_mixed_radius": 0.0176896110126916,
+  "first_support_radius": 0.05386157321467896,
+  "sign": 1,
+  "x0": [
+    0.5414784635642048,
+    0.8987019812530452
+  ],
+  "seed_controls": [
+    [
+      -0.4805818340796445
+    ],
+    [
+      -0.09267042057013844
+    ],
+    [
+      0.05682238056073649
+    ],
+    [
+      0.10135496998983215
+    ],
+    [
+      -0.022840216576688943
+    ]
+  ],
+  "Bmax": 1,
+  "optimized_initial": false,
+  "seed_full": true,
+  "search_seed": 939317,
+  "attempts": 119
+}

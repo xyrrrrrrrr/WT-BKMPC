@@ -1,0 +1,27 @@
+{
+  "files": {
+    "oscillator_audit.json": "b6d4af5b08f150e859a4c1c223f7e324d4b098e15fbafd8fb16f149ed25545e0",
+    "oscillator_linear_audit.json": "7b470b6a3f286db26e29e63d73bc8bb93f0f67d693f63bce9ff8794fdcabd346",
+    "oscillator_sample_counts.csv": "ee5ea0ce20b08c065ae8c2a5b1d2ca20f0bb8f2d54f7c9d8bee8832fcc02be89",
+    "oscillator_proposed.csv": "fc8fcdbc95692798b6fd515b6f0d3ad2806c68116e8371df0ff2db62d49f05ba",
+    "oscillator_nominal.csv": "1e439b52f8f3a698ce59022b8c417f64f4f26817ffada1cf19eecf8becb17b49",
+    "oscillator_robust.csv": "cbdb8d2c20e6c2cc01353298cbef32a3cc4454aacf5439c8b2c7bde78c2db183",
+    "oscillator_feedback.csv": "14ab730c849f26792b7318a69f1427f935c87a29cb56a2580ca37c7771675f4c",
+    "oscillator_uniform.csv": "dc8d759c23a8a960796e601081d684bd755e56dc7e87163b037438893701667c",
+    "oscillator_alpha05.csv": "5f3f3952209e6716674101a3d3dedbb8ccf77d00ceb15cae72f1afac40fba8c4",
+    "oscillator_alpha10.csv": "43c9ec350d63be94b1bcc2f571a7f09d044131a7a0968f85509349e46fc12f33",
+    "oscillator_alpha15.csv": "d8a0435e8cf936d41c204a7d6847192e2ad96c79b4cca1cc1af6a2206b630d6c",
+    "coverage.json": "109705799c1ca8f1bd42ab1c8d99ca22e6ba21856b6998667e27436183063f67",
+    "propagation.csv": "a29f3562bb7161c5b2ffbff7abcd981d0b1127af6307d18ebc89ca4e9a1c51cf",
+    "propagation_raw.csv": "7bbe6c9303fa13a5133ccb5d100819ff9587a5b7956561635a562634b61290a9",
+    "stress.csv": "23e60d95f14fe583cc4af9430fa64ff94f8f3929857abb6b6e8a3818e810d2a9",
+    "stress_summary.json": "5215914a87d754d5c4a879a655a660aefedbae464a5183f39fec0d990c1f9ddb",
+    "stress_design_search.csv": "b71df333d72fe01f133d04ed27f0dbd9631bbffac3e0b153d33132e3645bd515",
+    "sensitivity.csv": "28f90f9f4948022d9bd182eb899091954e496252d7136ea68bc4425dfdd05933",
+    "unicycle_sample_counts.csv": "3be849dbb870a57525ba0146e9bb5ef5de14b6163ed578a86bbbb1f93ec300ff",
+    "unicycle_straight_certificate_audit.json": "7d82f568991538a59f76ef09ae5916b28d95506adceab72bcb830a2ce8ae4270",
+    "unicycle_straight_certificate_sample_counts.csv": "56a88e20f2f9623c0903d70de9189d79d990e02d125f5c80209e144ae765ab23",
+    "unicycle_straight_certificate.csv": "1bf0bd70cadacb189db87d2609b9cac72c4974bd89bd7a88e70a0315f87b556a",
+    "timing_oscillator_serial.csv": "9eae6f70eedcde8c89fc9e43b2f0e559c2e86dfc1790790635a79c2dd3ef3889"
+  }
+}

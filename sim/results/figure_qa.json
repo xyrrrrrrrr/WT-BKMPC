@@ -1,0 +1,263 @@
+{
+  "figures": {
+    "fig1_input_dependence": {
+      "design_inches": [
+        7.1,
+        2.65
+      ],
+      "dpi": 300,
+      "png_px": [
+        2140,
+        826
+      ],
+      "pdf_inches": [
+        7.136660257975261,
+        2.7557466295030384
+      ],
+      "text_bounds_errors": 0,
+      "legend_data_overlaps": 0,
+      "legends": 1,
+      "legend_title_overlaps": 0,
+      "embedded_rasters": 0,
+      "vector_paths": 95,
+      "unicode_replacement": false
+    },
+    "fig2_tube_propagation": {
+      "design_inches": [
+        7.1,
+        2.65
+      ],
+      "dpi": 300,
+      "png_px": [
+        2130,
+        795
+      ],
+      "pdf_inches": [
+        7.100000169542101,
+        2.6500000423855252
+      ],
+      "text_bounds_errors": 0,
+      "legend_data_overlaps": 0,
+      "legends": 1,
+      "legend_title_overlaps": 0,
+      "pdf_file": "fig2_tube_propagation.pdf",
+      "embedded_rasters": 0,
+      "vector_paths": 958,
+      "unicode_replacement": false,
+      "annotation_checks": {
+        "monte_carlo": {
+          "annotation_data_overlaps": 0,
+          "annotation_pair_overlaps": 0,
+          "annotations_outside_panel": 0
+        }
+      },
+      "embedded_truetype": {
+        "CZRBLR+STIXGeneral-Regular": true,
+        "FTXWZA+STIXGeneral-Italic": true,
+        "BIWFUN+TimesNewRomanPSMT": true
+      },
+      "png_ink_margins_px": [
+        22,
+        40,
+        19,
+        24
+      ],
+      "pass": true,
+      "trials": 1000,
+      "joint_covered": 997,
+      "target": 0.8,
+      "exceed_per_step": [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "exceed_samples": [
+        {
+          "step": 1,
+          "trial": 16,
+          "error": 0.019076846602394882
+        },
+        {
+          "step": 1,
+          "trial": 751,
+          "error": 0.019085217982613003
+        },
+        {
+          "step": 1,
+          "trial": 835,
+          "error": 0.019085217982613003
+        }
+      ],
+      "cross_spacing_display_pt": 5.7,
+      "y_min": -0.002
+    },
+    "fig3_closed_loop_phase": {
+      "design_inches": [
+        3.5,
+        2.75
+      ],
+      "dpi": 300,
+      "png_px": [
+        1060,
+        853
+      ],
+      "pdf_inches": [
+        3.53666008843316,
+        2.844996770222982
+      ],
+      "text_bounds_errors": 0,
+      "legend_data_overlaps": 0,
+      "legends": 1,
+      "legend_title_overlaps": 0,
+      "pdf_file": "fig3_closed_loop_phase.pdf",
+      "embedded_rasters": 0,
+      "vector_paths": 86,
+      "unicode_replacement": false
+    },
+    "fig4_lyapunov_backup": {
+      "design_inches": [
+        7.1,
+        2.65
+      ],
+      "dpi": 300,
+      "png_px": [
+        2130,
+        795
+      ],
+      "pdf_inches": [
+        7.100000169542101,
+        2.6500000423855252
+      ],
+      "text_bounds_errors": 0,
+      "legend_data_overlaps": 0,
+      "legends": 1,
+      "legend_title_overlaps": 0,
+      "pdf_file": "fig4_lyapunov_backup.pdf",
+      "embedded_rasters": 0,
+      "vector_paths": 138,
+      "unicode_replacement": false,
+      "annotation_checks": {
+        "recovery": {
+          "annotation_data_overlaps": 0,
+          "annotation_pair_overlaps": 0,
+          "annotations_outside_panel": 0
+        },
+        "trigger_inset": {
+          "annotation_data_overlaps": 0,
+          "annotation_pair_overlaps": 0,
+          "annotations_outside_panel": 0
+        }
+      },
+      "embedded_truetype": {
+        "CZRBLR+STIXGeneral-Regular": true,
+        "FTXWZA+STIXGeneral-Italic": true,
+        "BIWFUN+TimesNewRomanPSMT": true
+      },
+      "png_ink_margins_px": [
+        22,
+        38,
+        19,
+        24
+      ],
+      "pass": true,
+      "stage_axis_floor": 1.300731939881619e-09,
+      "y_min": -0.01,
+      "disturbance_step": 0,
+      "error": 0.01913161864233919,
+      "mixed_radius": 0.0176896110126916,
+      "error_minus_radius": 0.0014420076296475896,
+      "backup_step": 1,
+      "full_step": 3
+    },
+    "fig5_ablation": {
+      "design_inches": [
+        7.1,
+        2.6
+      ],
+      "dpi": 300,
+      "png_px": [
+        2140,
+        811
+      ],
+      "pdf_inches": [
+        7.136660257975261,
+        2.7042467329237194
+      ],
+      "text_bounds_errors": 0,
+      "legend_data_overlaps": 0,
+      "legends": 1,
+      "legend_title_overlaps": 0,
+      "embedded_rasters": 0,
+      "vector_paths": 136,
+      "unicode_replacement": false
+    },
+    "fig6_unicycle_corridor": {
+      "design_inches": [
+        3.5,
+        2.75
+      ],
+      "dpi": 300,
+      "png_px": [
+        1060,
+        853
+      ],
+      "pdf_inches": [
+        3.53666008843316,
+        2.844996770222982
+      ],
+      "text_bounds_errors": 0,
+      "legend_data_overlaps": 0,
+      "legends": 1,
+      "legend_title_overlaps": 0,
+      "pdf_file": "fig6_unicycle_corridor.pdf",
+      "embedded_rasters": 0,
+      "vector_paths": 91,
+      "unicode_replacement": false
+    }
+  },
+  "phase_trial": 0,
+  "corridor_trial": 8,
+  "pass_all": true,
+  "tube_envelopes": {
+    "oscillator": {
+      "proposed": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.9746903245909664e-07,
+        "middle_median_gap": 2.752704832409414e-07
+      },
+      "robust": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.8220810626967676e-07,
+        "middle_median_gap": 3.702309643804913e-06
+      }
+    },
+    "unicycle": {
+      "proposed": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.995715032399037e-07,
+        "middle_median_gap": -6.768104200693958e-08
+      },
+      "robust": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.9925529486097826e-07,
+        "middle_median_gap": -1.639608504522272e-07
+      }
+    }
+  },
+  "trajectory_sources": {
+    "oscillator": {
+      "proposed": "solver_budget_oscillator_proposed",
+      "robust": "solver_budget_oscillator_robust",
+      "linear": "round4_oscillator_linear",
+      "nominal": "round4_oscillator_nominal"
+    },
+    "unicycle": {
+      "proposed": "solver_budget_unicycle_proposed",
+      "robust": "solver_budget_unicycle_robust",
+      "linear": "round4_unicycle_linear",
+      "nominal": "round4_unicycle_nominal"
+    }
+  }
+}

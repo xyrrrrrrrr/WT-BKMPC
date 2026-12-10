@@ -1,0 +1,1753 @@
+{
+  "trials": 100,
+  "steps": 64,
+  "workers": 6,
+  "wall_seconds": 109.40511490000063,
+  "seeds": {
+    "experiment_a": 942177,
+    "experiment_b": 943317
+  },
+  "experiments": [
+    {
+      "name": "experiment_a",
+      "benchmark": "oscillator",
+      "method": "proposed",
+      "trials": 100,
+      "steps": 64,
+      "N": 5,
+      "alpha": 0.2,
+      "eta": 0.04,
+      "Pmax": 5,
+      "Bmax": 9,
+      "strict": true,
+      "soft_fallback": false,
+      "bound": 0.175943826497554,
+      "shifted_trials": 6300,
+      "shifted_full_pct": 100.0,
+      "windows": 6000,
+      "eligible_windows": 6000,
+      "joint_safe_pct": 100.0,
+      "full_start_joint_safe_pct": 100.0,
+      "input_violation_pct": 0.0,
+      "full_pct": 100.0,
+      "backup_pct": 0.0,
+      "max_J_increase": -4.55706411032859e-44,
+      "max_average_bound_excess": -0.22249327545434083,
+      "tail_length": 16,
+      "tail_max": 0.00037307506206402135,
+      "tail_mean": 8.905774926979235e-06,
+      "tail_std": 2.777629734431971e-05,
+      "tail_max_bound_ratio": 0.0021204214406989035,
+      "tail_mean_bound_ratio": 5.061714925873256e-05,
+      "tail_nonzero_disturbances": [
+        14,
+        9,
+        8,
+        12,
+        6,
+        14,
+        13,
+        9,
+        11,
+        10,
+        11,
+        9,
+        10,
+        10,
+        11,
+        5,
+        10,
+        10,
+        10,
+        16,
+        11,
+        12,
+        8,
+        12,
+        12,
+        12,
+        10,
+        9,
+        12,
+        10,
+        8,
+        13,
+        14,
+        12,
+        14,
+        11,
+        9,
+        11,
+        8,
+        7,
+        5,
+        8,
+        8,
+        10,
+        12,
+        9,
+        7,
+        11,
+        7,
+        11,
+        13,
+        11,
+        9,
+        7,
+        10,
+        10,
+        12,
+        8,
+        5,
+        10,
+        7,
+        12,
+        9,
+        8,
+        7,
+        9,
+        9,
+        8,
+        10,
+        8,
+        10,
+        11,
+        10,
+        12,
+        8,
+        9,
+        8,
+        13,
+        10,
+        7,
+        11,
+        8,
+        10,
+        15,
+        11,
+        9,
+        8,
+        11,
+        13,
+        6,
+        9,
+        9,
+        7,
+        10,
+        11,
+        12,
+        8,
+        9,
+        7,
+        12
+      ],
+      "backup_episodes": [],
+      "all_recovery_within_N_minus_1": true,
+      "rmse": 0.2060070010031018,
+      "stage": 0.04972542241706022,
+      "solver_avg": 7.22486775,
+      "decision_avg": 71.7299218126891,
+      "decision_p95": 130.0297049878272,
+      "avg_iters": 1.213125,
+      "compile_ms": [
+        254.76729997899383,
+        244.33819999103434,
+        283.420500025386,
+        288.29520000726916,
+        269.5689999964088,
+        296.6897999867797,
+        1163.7438999896403,
+        1185.5770999973174,
+        1194.3172000173945,
+        1143.738899991149,
+        1166.8668999918737,
+        1118.709400005173,
+        1010.041600005934,
+        981.4666000020225,
+        949.817599990638,
+        943.9836000092328,
+        960.4229999822564,
+        979.5463000191376,
+        864.3087000236847,
+        816.663499979768,
+        900.6231999956071,
+        889.105300011579,
+        862.0111999916844,
+        886.2136999960057,
+        842.2360999975353,
+        902.8258999751415,
+        885.3014000051189,
+        895.7749000110198,
+        905.7312000077218,
+        858.2658999948762,
+        1067.6449000020511,
+        1179.374999977881,
+        1201.6057000146247,
+        1254.6673999750055,
+        1243.8451999914832,
+        1111.0226000018883,
+        1058.989000011934,
+        958.9454999950249,
+        967.1030000026803,
+        949.6887999994215,
+        891.0341000009794,
+        921.7820000194479,
+        979.1290999855846,
+        984.4580999924801,
+        932.6205999823287,
+        924.2469000164419,
+        922.2121000057086,
+        945.8223000110593,
+        974.9505000072531,
+        953.4785999858286,
+        911.6556999797467,
+        391.03019997128285,
+        396.07560000149533,
+        699.3160000129137,
+        1181.828200002201,
+        1184.395400021458,
+        1179.465799999889,
+        1184.8297999822535,
+        1190.2011999918614,
+        1100.8643000095617,
+        1060.6793999904767,
+        1094.3448999896646,
+        1112.275799998315,
+        1133.96659999853,
+        1079.5725999923889,
+        1319.5742999960203,
+        1222.5003000057768,
+        1079.2149999761023,
+        1070.861900021555,
+        1015.6362999987323,
+        1060.3296000044793,
+        1108.2013999985065,
+        1075.1854999980424,
+        1069.1119999974035,
+        1112.44880000595,
+        1048.072499979753,
+        1051.6830999986269,
+        1073.4830999863334,
+        1092.008400009945,
+        1134.8965000070166,
+        1167.0644000114407,
+        1255.8999999891967,
+        1278.4588999929838,
+        1162.2841999924276,
+        1215.8172000199556,
+        1161.6856000036933,
+        1174.7202000115067,
+        1114.3498999881558,
+        1104.1391999751795,
+        1176.4441000123043,
+        1094.6217999735381,
+        1166.055800014874,
+        1205.4599999974016,
+        1285.6259999971371,
+        1273.3027999929618,
+        1169.3578999838792,
+        1148.597699997481,
+        1122.4400000064634,
+        1105.619600013597,
+        1152.5956999976188
+      ],
+      "dpp": true,
+      "seed_metadata": [
+        {
+          "trial": 0,
+          "initial": [
+            0.6032164350241027,
+            1.26164837104189
+          ],
+          "seed": [
+            942177,
+            0
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 1,
+          "initial": [
+            0.21293658740774796,
+            1.0536728135902975
+          ],
+          "seed": [
+            942177,
+            1
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 2,
+          "initial": [
+            0.6036405710770085,
+            1.2732705610588693
+          ],
+          "seed": [
+            942177,
+            2
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 3,
+          "initial": [
+            0.5958841313302753,
+            1.265242413625037
+          ],
+          "seed": [
+            942177,
+            3
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 4,
+          "initial": [
+            0.5941212745764531,
+            1.272979103274608
+          ],
+          "seed": [
+            942177,
+            4
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 5,
+          "initial": [
+            0.40534712235846526,
+            1.0506847762085336
+          ],
+          "seed": [
+            942177,
+            5
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 6,
+          "initial": [
+            0.4128613095973924,
+            1.0074345204688195
+          ],
+          "seed": [
+            942177,
+            6
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 7,
+          "initial": [
+            0.6007727335477379,
+            1.2709048861212708
+          ],
+          "seed": [
+            942177,
+            7
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 8,
+          "initial": [
+            0.5956390289398004,
+            1.2683501504217545
+          ],
+          "seed": [
+            942177,
+            8
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 9,
+          "initial": [
+            0.5928275145493126,
+            1.2689075151390472
+          ],
+          "seed": [
+            942177,
+            9
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 10,
+          "initial": [
+            0.6059529870477485,
+            1.2625758476286373
+          ],
+          "seed": [
+            942177,
+            10
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 11,
+          "initial": [
+            0.40155074920621525,
+            1.102256690623257
+          ],
+          "seed": [
+            942177,
+            11
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 12,
+          "initial": [
+            0.5991333604468524,
+            1.2713392208121292
+          ],
+          "seed": [
+            942177,
+            12
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 13,
+          "initial": [
+            0.400031551246791,
+            0.9913570017997009
+          ],
+          "seed": [
+            942177,
+            13
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 14,
+          "initial": [
+            0.3501218746443025,
+            0.7199927653517973
+          ],
+          "seed": [
+            942177,
+            14
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 15,
+          "initial": [
+            0.6022398745043763,
+            1.261102306440157
+          ],
+          "seed": [
+            942177,
+            15
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 16,
+          "initial": [
+            0.35654804577953214,
+            1.068715855157444
+          ],
+          "seed": [
+            942177,
+            16
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 17,
+          "initial": [
+            0.6009108313666375,
+            1.273307216579954
+          ],
+          "seed": [
+            942177,
+            17
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 18,
+          "initial": [
+            0.5997458143734538,
+            1.2690168954379664
+          ],
+          "seed": [
+            942177,
+            18
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 19,
+          "initial": [
+            0.6000032368419236,
+            1.2725784291557092
+          ],
+          "seed": [
+            942177,
+            19
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 20,
+          "initial": [
+            0.6003892066608547,
+            1.2632431274666365
+          ],
+          "seed": [
+            942177,
+            20
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 21,
+          "initial": [
+            0.6064434870716856,
+            1.2619485586627366
+          ],
+          "seed": [
+            942177,
+            21
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 22,
+          "initial": [
+            0.30858540034626447,
+            1.05229009052106
+          ],
+          "seed": [
+            942177,
+            22
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 23,
+          "initial": [
+            0.606217099953197,
+            1.2657589752044838
+          ],
+          "seed": [
+            942177,
+            23
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 24,
+          "initial": [
+            0.5899570815545813,
+            1.2711386393657604
+          ],
+          "seed": [
+            942177,
+            24
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 25,
+          "initial": [
+            0.602999907920056,
+            1.2700891913722827
+          ],
+          "seed": [
+            942177,
+            25
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 26,
+          "initial": [
+            0.6051388943568876,
+            1.266428706621192
+          ],
+          "seed": [
+            942177,
+            26
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 27,
+          "initial": [
+            0.5937354109521146,
+            1.2693900298836651
+          ],
+          "seed": [
+            942177,
+            27
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 28,
+          "initial": [
+            0.6048172205210178,
+            1.2633809465246197
+          ],
+          "seed": [
+            942177,
+            28
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 29,
+          "initial": [
+            0.5927866654784244,
+            1.2736310748200812
+          ],
+          "seed": [
+            942177,
+            29
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 30,
+          "initial": [
+            0.19066168126206925,
+            0.8915633335856787
+          ],
+          "seed": [
+            942177,
+            30
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 31,
+          "initial": [
+            0.5971850677762487,
+            1.2672557577077084
+          ],
+          "seed": [
+            942177,
+            31
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 32,
+          "initial": [
+            0.3224146242083997,
+            0.9027022968161853
+          ],
+          "seed": [
+            942177,
+            32
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 33,
+          "initial": [
+            0.3183039112050303,
+            0.7637935094188052
+          ],
+          "seed": [
+            942177,
+            33
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 34,
+          "initial": [
+            0.5997439317127652,
+            1.265587483509334
+          ],
+          "seed": [
+            942177,
+            34
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 35,
+          "initial": [
+            0.605118613560756,
+            1.26104470199686
+          ],
+          "seed": [
+            942177,
+            35
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 36,
+          "initial": [
+            0.5987701556733908,
+            1.264797647963956
+          ],
+          "seed": [
+            942177,
+            36
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 37,
+          "initial": [
+            0.2813606399355406,
+            0.875916848909404
+          ],
+          "seed": [
+            942177,
+            37
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 38,
+          "initial": [
+            0.5145593153613995,
+            0.9105011878764381
+          ],
+          "seed": [
+            942177,
+            38
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 39,
+          "initial": [
+            0.6055956189710938,
+            1.2677045761735843
+          ],
+          "seed": [
+            942177,
+            39
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 40,
+          "initial": [
+            0.3001096231909272,
+            0.7839823100786334
+          ],
+          "seed": [
+            942177,
+            40
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 41,
+          "initial": [
+            0.6054355247970729,
+            1.2624685625052643
+          ],
+          "seed": [
+            942177,
+            41
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 42,
+          "initial": [
+            0.23948224393219808,
+            0.7047522946644023
+          ],
+          "seed": [
+            942177,
+            42
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 43,
+          "initial": [
+            0.1902744195161146,
+            1.0040595460421042
+          ],
+          "seed": [
+            942177,
+            43
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 44,
+          "initial": [
+            0.18887334058109836,
+            1.0323261722332906
+          ],
+          "seed": [
+            942177,
+            44
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 45,
+          "initial": [
+            0.6053054218544814,
+            1.262434535347142
+          ],
+          "seed": [
+            942177,
+            45
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 46,
+          "initial": [
+            0.46292829192386287,
+            0.8673254821532992
+          ],
+          "seed": [
+            942177,
+            46
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 47,
+          "initial": [
+            0.5986174194180351,
+            1.2655984482166902
+          ],
+          "seed": [
+            942177,
+            47
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 48,
+          "initial": [
+            0.6028424168268312,
+            1.2612920471864475
+          ],
+          "seed": [
+            942177,
+            48
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 49,
+          "initial": [
+            0.5980821127017515,
+            1.265526991996177
+          ],
+          "seed": [
+            942177,
+            49
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 50,
+          "initial": [
+            0.6054780932097025,
+            1.2621099278742534
+          ],
+          "seed": [
+            942177,
+            50
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 51,
+          "initial": [
+            0.5922998033990061,
+            1.2739143693745143
+          ],
+          "seed": [
+            942177,
+            51
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 52,
+          "initial": [
+            0.42922280206369023,
+            0.7158327548009461
+          ],
+          "seed": [
+            942177,
+            52
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 53,
+          "initial": [
+            0.6050635436876013,
+            1.2675078920022251
+          ],
+          "seed": [
+            942177,
+            53
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 54,
+          "initial": [
+            0.4135497323284224,
+            0.9664307730539772
+          ],
+          "seed": [
+            942177,
+            54
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 55,
+          "initial": [
+            0.6053130890553461,
+            1.2637762341458945
+          ],
+          "seed": [
+            942177,
+            55
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 56,
+          "initial": [
+            0.597608624587371,
+            1.2650044856795366
+          ],
+          "seed": [
+            942177,
+            56
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 57,
+          "initial": [
+            0.24436577971299298,
+            0.8085352293889531
+          ],
+          "seed": [
+            942177,
+            57
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 58,
+          "initial": [
+            0.5883286105358472,
+            1.2719828193182132
+          ],
+          "seed": [
+            942177,
+            58
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 59,
+          "initial": [
+            0.4963637335758101,
+            0.74424827345048
+          ],
+          "seed": [
+            942177,
+            59
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 60,
+          "initial": [
+            0.5858420071106392,
+            1.2740705863433912
+          ],
+          "seed": [
+            942177,
+            60
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 61,
+          "initial": [
+            0.6021682623596397,
+            1.2657795179475555
+          ],
+          "seed": [
+            942177,
+            61
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 62,
+          "initial": [
+            0.6035707895090516,
+            1.2737549714726746
+          ],
+          "seed": [
+            942177,
+            62
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 63,
+          "initial": [
+            0.6068737740768788,
+            1.2637832463998382
+          ],
+          "seed": [
+            942177,
+            63
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 64,
+          "initial": [
+            0.603051035940718,
+            1.2640604660651835
+          ],
+          "seed": [
+            942177,
+            64
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 65,
+          "initial": [
+            0.6069686171342147,
+            1.2622559489961918
+          ],
+          "seed": [
+            942177,
+            65
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 66,
+          "initial": [
+            0.4050259612332925,
+            0.8868610772423349
+          ],
+          "seed": [
+            942177,
+            66
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 67,
+          "initial": [
+            0.6052886136341571,
+            1.2612860246188913
+          ],
+          "seed": [
+            942177,
+            67
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 68,
+          "initial": [
+            0.38384280237003476,
+            0.9898983174806201
+          ],
+          "seed": [
+            942177,
+            68
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 69,
+          "initial": [
+            0.5989032838614834,
+            1.2676686061771296
+          ],
+          "seed": [
+            942177,
+            69
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 70,
+          "initial": [
+            0.454070801597821,
+            1.0436600738261324
+          ],
+          "seed": [
+            942177,
+            70
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 71,
+          "initial": [
+            0.5983311613376333,
+            1.2648096177051547
+          ],
+          "seed": [
+            942177,
+            71
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 72,
+          "initial": [
+            0.6005621621174425,
+            1.2741259599935189
+          ],
+          "seed": [
+            942177,
+            72
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 73,
+          "initial": [
+            0.6037047587436205,
+            1.2741510727993344
+          ],
+          "seed": [
+            942177,
+            73
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 74,
+          "initial": [
+            0.5949876626025454,
+            1.2725309301475745
+          ],
+          "seed": [
+            942177,
+            74
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 75,
+          "initial": [
+            0.6045750078240658,
+            1.2722074752410926
+          ],
+          "seed": [
+            942177,
+            75
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 76,
+          "initial": [
+            0.41039924843589093,
+            0.8873312072032549
+          ],
+          "seed": [
+            942177,
+            76
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 77,
+          "initial": [
+            0.4233453356034833,
+            0.9182450697686781
+          ],
+          "seed": [
+            942177,
+            77
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 78,
+          "initial": [
+            0.462818612035248,
+            1.1167203429050667
+          ],
+          "seed": [
+            942177,
+            78
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 79,
+          "initial": [
+            0.5972263804791054,
+            1.26617743769306
+          ],
+          "seed": [
+            942177,
+            79
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 80,
+          "initial": [
+            0.4000078356193325,
+            1.0562064523341097
+          ],
+          "seed": [
+            942177,
+            80
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 81,
+          "initial": [
+            0.3288236062887515,
+            1.038527839011431
+          ],
+          "seed": [
+            942177,
+            81
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 82,
+          "initial": [
+            0.6035146885524616,
+            1.26801330315483
+          ],
+          "seed": [
+            942177,
+            82
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 83,
+          "initial": [
+            0.5896255421087163,
+            1.2743979422792127
+          ],
+          "seed": [
+            942177,
+            83
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 84,
+          "initial": [
+            0.5899319796495242,
+            1.2727028043361903
+          ],
+          "seed": [
+            942177,
+            84
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 85,
+          "initial": [
+            0.5997880273254659,
+            1.271073159167029
+          ],
+          "seed": [
+            942177,
+            85
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 86,
+          "initial": [
+            0.6049504020054648,
+            1.2639441665516262
+          ],
+          "seed": [
+            942177,
+            86
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 87,
+          "initial": [
+            0.3760282750071363,
+            0.7652593744526727
+          ],
+          "seed": [
+            942177,
+            87
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 88,
+          "initial": [
+            0.6012769581618352,
+            1.2704273954167085
+          ],
+          "seed": [
+            942177,
+            88
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 89,
+          "initial": [
+            0.602424633964318,
+            1.2666608904713086
+          ],
+          "seed": [
+            942177,
+            89
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 90,
+          "initial": [
+            0.16354566449323646,
+            1.0991996379542126
+          ],
+          "seed": [
+            942177,
+            90
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 91,
+          "initial": [
+            0.4824910239897202,
+            0.9225872539843234
+          ],
+          "seed": [
+            942177,
+            91
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 92,
+          "initial": [
+            0.5960560405459596,
+            1.2700108957223075
+          ],
+          "seed": [
+            942177,
+            92
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 93,
+          "initial": [
+            0.6047659391282424,
+            1.2638401057990143
+          ],
+          "seed": [
+            942177,
+            93
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 94,
+          "initial": [
+            0.601482166219435,
+            1.2622820691079206
+          ],
+          "seed": [
+            942177,
+            94
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 95,
+          "initial": [
+            0.6005221250822409,
+            1.2668819948348486
+          ],
+          "seed": [
+            942177,
+            95
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 96,
+          "initial": [
+            0.3859338144240165,
+            0.8833235235995285
+          ],
+          "seed": [
+            942177,
+            96
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 97,
+          "initial": [
+            0.5959383396226385,
+            1.2702451098012184
+          ],
+          "seed": [
+            942177,
+            97
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 98,
+          "initial": [
+            0.6065560463934044,
+            1.2637265261531525
+          ],
+          "seed": [
+            942177,
+            98
+          ],
+          "initial_stratum": "wall",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        },
+        {
+          "trial": 99,
+          "initial": [
+            0.39320735419427655,
+            0.7696112320147062
+          ],
+          "seed": [
+            942177,
+            99
+          ],
+          "initial_stratum": "approach",
+          "initial_direct_seed": false,
+          "original_seed_controls": null
+        }
+      ]
+    },
+    {
+      "name": "experiment_b",
+      "benchmark": "oscillator",
+      "method": "proposed",
+      "trials": 1,
+      "steps": 64,
+      "N": 5,
+      "alpha": 0.2,
+      "eta": 0.04,
+      "Pmax": 5,
+      "Bmax": 9,
+      "strict": true,
+      "soft_fallback": false,
+      "bound": 0.175943826497554,
+      "shifted_trials": 61,
+      "shifted_full_pct": 98.36065573770492,
+      "windows": 60,
+      "eligible_windows": 58,
+      "joint_safe_pct": 100.0,
+      "full_start_joint_safe_pct": 100.0,
+      "input_violation_pct": 0.0,
+      "full_pct": 96.875,
+      "backup_pct": 3.125,
+      "max_J_increase": -1.1770907100328511e-45,
+      "max_average_bound_excess": -0.3063679203029206,
+      "tail_length": 16,
+      "tail_max": 0.0001186256455213446,
+      "tail_mean": 1.7517745259750954e-05,
+      "tail_std": 3.266515308564006e-05,
+      "tail_max_bound_ratio": 0.0006742245402000152,
+      "tail_mean_bound_ratio": 9.956442126143306e-05,
+      "tail_nonzero_disturbances": [
+        13
+      ],
+      "backup_episodes": [
+        {
+          "trial": 0,
+          "trigger": 1,
+          "recovery": 3,
+          "steps": 2
+        }
+      ],
+      "all_recovery_within_N_minus_1": true,
+      "rmse": 0.17259718499297208,
+      "stage": 0.02278541337729285,
+      "solver_avg": 3.3708703125,
+      "decision_avg": 37.45745937567335,
+      "decision_p95": 70.97891501471167,
+      "avg_iters": 1.015625,
+      "compile_ms": [
+        228.24659998877905
+      ],
+      "dpp": true,
+      "seed_metadata": [
+        {
+          "trial": 0,
+          "initial": [
+            0.5414784635642048,
+            0.8987019812530452
+          ],
+          "seed": [
+            943317,
+            0
+          ],
+          "initial_stratum": "archived_endpoint_stress",
+          "initial_direct_seed": true,
+          "original_seed_controls": [
+            [
+              -0.4805818340796445
+            ],
+            [
+              -0.09267042057013844
+            ],
+            [
+              0.05682238056073649
+            ],
+            [
+              0.10135496998983215
+            ],
+            [
+              -0.022840216576688943
+            ]
+          ]
+        }
+      ],
+      "trigger": 1,
+      "recovery": 3,
+      "elapsed_steps": 2,
+      "limit": 4,
+      "first_measured_error": 0.01913161864233919,
+      "first_mixed_radius": 0.0176896110126916,
+      "first_support_radius": 0.05386157321467896,
+      "post_impulse_nonzero": 45
+    }
+  ]
+}

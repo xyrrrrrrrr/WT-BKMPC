@@ -1,0 +1,101 @@
+{
+  "round": 1,
+  "comparison": [
+    {
+      "name": "oscillator_alpha05",
+      "rmse": "0.30951506780177124",
+      "stage": "0.3778259155299831",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "oscillator_alpha10",
+      "rmse": "0.3095150702154896",
+      "stage": "0.37782592086358635",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "oscillator_alpha15",
+      "rmse": "0.30951507006629475",
+      "stage": "0.3778259217419919",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "oscillator_linear",
+      "rmse": "0.3203932497053637",
+      "stage": "0.4120408421431901",
+      "joint_pct": "0.0",
+      "full_pct": "90.125",
+      "avg_iters": "1.676875"
+    },
+    {
+      "name": "oscillator_nominal",
+      "rmse": "0.30240966421562937",
+      "stage": "0.3623113612049877",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "oscillator_proposed",
+      "rmse": "0.30951506971412807",
+      "stage": "0.3778259218307398",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "oscillator_robust",
+      "rmse": "0.30951511872485427",
+      "stage": "0.37782601711862296",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "oscillator_uniform",
+      "rmse": "0.30951510347985484",
+      "stage": "0.37782623202415744",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "unicycle_linear",
+      "rmse": "1.2625165823407427",
+      "stage": "5.161591341628706",
+      "joint_pct": "11.59090909090909",
+      "full_pct": "28.076923076923077",
+      "avg_iters": "1.035"
+    },
+    {
+      "name": "unicycle_nominal",
+      "rmse": "0.053631039384226545",
+      "stage": "0.0545002335646614",
+      "joint_pct": "0.0",
+      "full_pct": "100.0",
+      "avg_iters": "1.0"
+    },
+    {
+      "name": "unicycle_proposed",
+      "rmse": "0.05860366527867079",
+      "stage": "0.055091592748178736",
+      "joint_pct": "0.0",
+      "full_pct": "99.34615384615385",
+      "avg_iters": "1.0238461538461539"
+    },
+    {
+      "name": "unicycle_robust",
+      "rmse": "0.0660259213011505",
+      "stage": "0.057631455945042265",
+      "joint_pct": "0.0",
+      "full_pct": "98.11538461538461",
+      "avg_iters": "1.0534615384615384"
+    }
+  ]
+}

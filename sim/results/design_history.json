@@ -1,0 +1,109 @@
+{
+  "design": "pilot before final benchmark parameter choices",
+  "unicycle_constraints": [
+    3.75,
+    0.18,
+    0.85,
+    0.65,
+    0.18,
+    0.85
+  ],
+  "unicycle_wmax": 0.009,
+  "unicycle_heading_grid": 0.4,
+  "unicycle_reference_y0": 0.055,
+  "unicycle_reference_theta0": 0.1,
+  "unicycle_heading_amplitude": 0.16,
+  "unicycle_initial_y": [
+    0.095,
+    0.165
+  ],
+  "unicycle_initial_heading": [
+    -0.1,
+    0.25
+  ],
+  "failed_restoration_action": "bounded first input from moving-reference seed",
+  "bench2_pilot": [
+    {
+      "method": "linear",
+      "trials": "100",
+      "rmse": "0.07443093949449711",
+      "joint_pct": "24.409090909090907",
+      "full_pct": "0.0"
+    },
+    {
+      "method": "nominal",
+      "trials": "100",
+      "rmse": "0.05860282889812978",
+      "joint_pct": "2.272727272727273",
+      "full_pct": "98.03846153846155"
+    },
+    {
+      "method": "proposed",
+      "trials": "100",
+      "rmse": "0.08740668053243456",
+      "joint_pct": "24.409090909090907",
+      "full_pct": "56.84615384615385"
+    },
+    {
+      "method": "robust",
+      "trials": "100",
+      "rmse": "0.07970474702432231",
+      "joint_pct": "24.409090909090907",
+      "full_pct": "23.384615384615383"
+    }
+  ],
+  "bench1_stress_optimized_attempts": 52,
+  "pilot_simulation_s": 240.944354057312,
+  "second_unicycle_comparison": [
+    {
+      "method": "linear",
+      "trials": "100",
+      "rmse": "1.4950378117009",
+      "joint_pct": "11.59090909090909",
+      "full_pct": "0.0"
+    },
+    {
+      "method": "nominal",
+      "trials": "100",
+      "rmse": "0.053631039245675645",
+      "joint_pct": "0.0",
+      "full_pct": "100.0"
+    },
+    {
+      "method": "proposed",
+      "trials": "100",
+      "rmse": "0.056887929709184805",
+      "joint_pct": "0.0",
+      "full_pct": "99.42307692307692"
+    },
+    {
+      "method": "robust",
+      "trials": "100",
+      "rmse": "0.06426729504658574",
+      "joint_pct": "0.0",
+      "full_pct": "98.53846153846155"
+    }
+  ],
+  "second_unicycle_input_interval": [
+    [
+      -1,
+      -1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "second_unicycle_corridor_half_width": 0.205,
+  "cruise_weighted_linear_pilot": [
+    {
+      "method": "linear",
+      "trials": "100",
+      "rmse": "1.4950378117009",
+      "full_pct": "0.0",
+      "joint_pct": "11.59090909090909"
+    }
+  ],
+  "cruise_weight_center": 0.85,
+  "cruise_weight_bandwidth": 0.42
+}

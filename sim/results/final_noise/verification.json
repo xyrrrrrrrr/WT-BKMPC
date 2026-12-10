@@ -1,0 +1,587 @@
+{
+  "verification_pass": true,
+  "legacy_gates": {
+    "Gate 1": "PASS",
+    "Gate 2": "PASS",
+    "Gate 3": "PASS",
+    "Gate 4": "PASS"
+  },
+  "legacy": {
+    "gates": {
+      "Gate 1": "PASS",
+      "Gate 2": "PASS",
+      "Gate 3": "PASS",
+      "Gate 4": "PASS"
+    },
+    "targets": {
+      "round3_robot_proposed": true,
+      "round3_robot_robust": false,
+      "round3_robot_nominal": true,
+      "round3_robot_feedback": true,
+      "round3_robot_linear": false,
+      "oscillator_nominal_joint_window_target": true,
+      "oscillator_feedback_separation": true,
+      "oscillator_proposed_safety": true,
+      "oscillator_robust_separation": true,
+      "oscillator_uniform_cost_separation": true,
+      "oscillator_risk_stage_decreases": true,
+      "oscillator_risk_rmse_decreases": false,
+      "oscillator_multiple_regions": true,
+      "robot_cruise_SDP_and_screening": true,
+      "robot_S_bend_terminal": false,
+      "robot_straight_full_certificate": true,
+      "robot_nominal_joint_window_target": true,
+      "robot_proposed_safety": true,
+      "robot_proposed_outperforms_robust": true,
+      "robot_proposed_outperforms_linear": true,
+      "robot_proposed_outperforms_feedback": false,
+      "scp_budget": true
+    },
+    "offline": {
+      "oscillator": {
+        "min_contraction_eigenvalue": 0.004428806901748337,
+        "min_gain_eigenvalue": 0.15109535874557262,
+        "min_X_eigenvalue": 0.0,
+        "lmi": true,
+        "calibration_event": true,
+        "terminal_certified": true,
+        "rank": 7,
+        "condition": 104.57292415867089,
+        "formula_max_discrepancy": 2.7755575615628914e-17,
+        "recomputed_ed": 5.0703674704685926e-05,
+        "recomputed_zeta": 3.509853939672961e-05,
+        "actual_mean_error": 1.6194846592471825e-06,
+        "actual_W1_coupling": 3.3165560451206343e-06,
+        "recomputed_dmax": 0.00047856727131905663,
+        "recomputed_rinf": 0.19052966464175264,
+        "rho_eff": 0.7171653293332341,
+        "screening": 0.7175495948908487,
+        "recomputed_terminal_margins": {
+          "region": 0.13447030358170597,
+          "state": 0.030835634241981713,
+          "input": 0.20418664663394326
+        },
+        "reference_defect": 1.0630477778388876e-22,
+        "raw_histogram_center_error": 0.0,
+        "raw_histogram_CVaR_table_error": 0.0
+      },
+      "unicycle": {
+        "min_contraction_eigenvalue": 0.0007059055027956604,
+        "min_gain_eigenvalue": 0.4636431297752185,
+        "min_X_eigenvalue": 1.0000481703967015e-07,
+        "lmi": true,
+        "calibration_event": true,
+        "terminal_certified": false,
+        "rank": 4,
+        "condition": 15.68964299340935,
+        "formula_max_discrepancy": 0.0,
+        "recomputed_ed": 8.316963937081549e-06,
+        "recomputed_zeta": 5.894574726416983e-06,
+        "actual_mean_error": 6.056393980979345e-07,
+        "actual_W1_coupling": 1.2225095915793029e-06,
+        "recomputed_dmax": 0.005069025602677291,
+        "recomputed_rinf": 0.2824808724805547,
+        "rho_eff": 0.9360345187482035,
+        "screening": 0.972563237937146,
+        "recomputed_terminal_margins": {
+          "region": -0.8621945479518185,
+          "state": -0.8741945479518185,
+          "input": -1.948915838914441
+        },
+        "reference_defect": 0.00044671577640108495,
+        "raw_histogram_center_error": 0.0,
+        "raw_histogram_CVaR_table_error": 0.0
+      },
+      "straight": {
+        "min_contraction_eigenvalue": 0.001003783012496516,
+        "min_gain_eigenvalue": 0.6318022910469251,
+        "min_X_eigenvalue": 1.0338843161270638e-07,
+        "lmi": true,
+        "calibration_event": true,
+        "terminal_certified": true,
+        "rank": 4,
+        "condition": 35.48867204938381,
+        "formula_max_discrepancy": 1.0842021724855044e-19,
+        "recomputed_ed": 3.198832283492904e-07,
+        "recomputed_zeta": 2.2671441255449933e-07,
+        "actual_mean_error": 2.3293823003769498e-08,
+        "actual_W1_coupling": 4.701959967612999e-08,
+        "recomputed_dmax": 0.0005274242435736816,
+        "recomputed_rinf": 0.014770639041483619,
+        "rho_eff": 0.9304414511219836,
+        "screening": 0.9396987023555866,
+        "recomputed_terminal_margins": {
+          "region": 0.014754589012417128,
+          "state": 0.01425592530418894,
+          "input": 0.24489471931114742
+        },
+        "reference_defect": 1.792996763965527e-18,
+        "raw_histogram_center_error": 0.0,
+        "raw_histogram_CVaR_table_error": 0.0
+      }
+    },
+    "raw_rollout_rows": 17600,
+    "paired_disturbances_and_initial_states": true,
+    "common_physical_reference": true,
+    "metric_discrepancy": 0.0,
+    "successes": 997,
+    "clopper_pearson95": [
+      0.9912579767615217,
+      0.9993809000683505
+    ],
+    "strict_shrink_percent": 67.40530072023728,
+    "robust_cost_gap_pct": 6.137664385635655,
+    "robust_initial_gap_pp": 51.0,
+    "uniform_cost_gap_pct": 1.8365346164747498,
+    "risk_stage": [
+      0.24558863170568965,
+      0.23971170580804435,
+      0.23762804683438407,
+      0.2364493348968764
+    ],
+    "risk_rmse": [
+      0.4558439401361294,
+      0.45760876068564055,
+      0.45827086193826483,
+      0.45865636685133354
+    ],
+    "risk_drift_rmse": [
+      0.34522421984252605,
+      0.34598741851162623,
+      0.34631306315023014,
+      0.34651336141422984
+    ],
+    "largest_barycentric_reconstruction_error": 1.7554167342883506e-16,
+    "certified_rollout_checks": [
+      {
+        "name": "oscillator_proposed",
+        "max_J_increase": -8.422143119858919e-20,
+        "max_average_excess": -0.26501316056940294,
+        "zero_input_violations": true
+      },
+      {
+        "name": "unicycle_straight_certificate",
+        "max_J_increase": -5.430768781195586e-27,
+        "max_average_excess": -0.030803188256391185,
+        "zero_input_violations": true
+      }
+    ],
+    "frozen_hashes_verified": true,
+    "figure_qa_verified": true,
+    "oscillator_linear_feedback_max_control_difference": 0.7560521304027663,
+    "round4": {
+      "frozen_hashes_verified": true,
+      "cases": {
+        "oscillator": {
+          "proposed": true,
+          "nominal": true,
+          "robust": true,
+          "linear": true,
+          "linear_distinct_from_robust": true,
+          "terminal_anchor_certified": true,
+          "mid_phase_upper_wall_gap": {
+            "proposed": {
+              "min": -1.9804879702878253e-07,
+              "median": 5.676877914417844e-07
+            },
+            "robust": {
+              "min": -1.952613403188863e-07,
+              "median": 4.418927171956355e-06
+            }
+          }
+        },
+        "unicycle": {
+          "proposed": true,
+          "nominal": true,
+          "robust": true,
+          "linear": false,
+          "linear_distinct_from_robust": true,
+          "terminal_anchor_certified": false,
+          "mid_phase_upper_wall_gap": {
+            "proposed": {
+              "min": 0.006746143971976579,
+              "median": 0.01322883919101224
+            },
+            "robust": {
+              "min": 0.018901112171077677,
+              "median": 0.02531425604412437
+            }
+          }
+        }
+      }
+    },
+    "plotted_tube_envelopes": {
+      "oscillator": {
+        "proposed": {
+          "covered_steps": 24,
+          "middle_min_gap": -1.9746903245909664e-07,
+          "middle_median_gap": 2.752704832409414e-07
+        },
+        "robust": {
+          "covered_steps": 24,
+          "middle_min_gap": -1.8220810626967676e-07,
+          "middle_median_gap": 3.702309643804913e-06
+        }
+      },
+      "unicycle": {
+        "proposed": {
+          "covered_steps": 24,
+          "middle_min_gap": -1.995715032399037e-07,
+          "middle_median_gap": -6.768104200693958e-08
+        },
+        "robust": {
+          "covered_steps": 24,
+          "middle_min_gap": -1.9925529486097826e-07,
+          "middle_median_gap": -1.639608504522272e-07
+        }
+      }
+    },
+    "solver_budget": {
+      "verified": true,
+      "rollouts_per_configuration": 100,
+      "configurations": 8
+    },
+    "historical_unmodified_verifier": {
+      "pass_all": false,
+      "exception": "Fourth-round frozen artifacts changed"
+    },
+    "allowed_historical_figure_hash_differences": [
+      "figures/fig2_tube_propagation.pdf",
+      "figures/fig2_tube_propagation.png",
+      "figures/fig4_lyapunov_backup.pdf",
+      "figures/fig4_lyapunov_backup.png"
+    ],
+    "nonfigure_historical_assets_verified": true
+  },
+  "original_propagation": {
+    "paths": 1000,
+    "successes": 997,
+    "joint": 0.997,
+    "exceed_per_step": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "clopper_pearson95": [
+      0.9912579767615217,
+      0.9993809000683505
+    ],
+    "max_state_discrepancy": 0.0,
+    "max_error_norm_discrepancy": 0.0,
+    "fixed_plan_hard_margin": 0.0,
+    "fixed_plan_state_margin": 0.17964911681686546
+  },
+  "experiment_a": {
+    "trials": 100,
+    "steps": 64,
+    "shifted_trials": 6300,
+    "windows": 6000,
+    "eligible_windows": 6000,
+    "shifted_full_pct": 100.0,
+    "joint_safe_pct": 100.0,
+    "full_start_joint_safe_pct": 100.0,
+    "input_violation_pct": 0.0,
+    "full_pct": 100.0,
+    "backup_episodes": [],
+    "max_J_increase": -4.55706411032859e-44,
+    "max_average_bound_excess": -0.22249327545434083,
+    "bound": 0.175943826497554,
+    "tail_max": 0.00037307506206402135,
+    "tail_mean": 8.905774926979235e-06,
+    "tail_std": 2.777629734431971e-05,
+    "tail_max_bound_ratio": 0.0021204214406989035,
+    "tail_mean_bound_ratio": 5.061714925873256e-05,
+    "tail_nonzero_disturbances": [
+      14,
+      9,
+      8,
+      12,
+      6,
+      14,
+      13,
+      9,
+      11,
+      10,
+      11,
+      9,
+      10,
+      10,
+      11,
+      5,
+      10,
+      10,
+      10,
+      16,
+      11,
+      12,
+      8,
+      12,
+      12,
+      12,
+      10,
+      9,
+      12,
+      10,
+      8,
+      13,
+      14,
+      12,
+      14,
+      11,
+      9,
+      11,
+      8,
+      7,
+      5,
+      8,
+      8,
+      10,
+      12,
+      9,
+      7,
+      11,
+      7,
+      11,
+      13,
+      11,
+      9,
+      7,
+      10,
+      10,
+      12,
+      8,
+      5,
+      10,
+      7,
+      12,
+      9,
+      8,
+      7,
+      9,
+      9,
+      8,
+      10,
+      8,
+      10,
+      11,
+      10,
+      12,
+      8,
+      9,
+      8,
+      13,
+      10,
+      7,
+      11,
+      8,
+      10,
+      15,
+      11,
+      9,
+      8,
+      11,
+      13,
+      6,
+      9,
+      9,
+      7,
+      10,
+      11,
+      12,
+      8,
+      9,
+      7,
+      12
+    ],
+    "max_objective_discrepancy": 0.0,
+    "max_plan_margin_discrepancy": 0.0,
+    "max_physical_transition_discrepancy": 0.0,
+    "noise_seed_verified": true,
+    "theorem_measurements_pass": true
+  },
+  "experiment_b": {
+    "trials": 1,
+    "steps": 64,
+    "shifted_trials": 61,
+    "windows": 60,
+    "eligible_windows": 58,
+    "shifted_full_pct": 98.36065573770492,
+    "joint_safe_pct": 100.0,
+    "full_start_joint_safe_pct": 100.0,
+    "input_violation_pct": 0.0,
+    "full_pct": 96.875,
+    "backup_episodes": [
+      {
+        "trial": 0,
+        "trigger": 1,
+        "recovery": 3,
+        "steps": 2
+      }
+    ],
+    "max_J_increase": -1.1770907100328511e-45,
+    "max_average_bound_excess": -0.3063679203029206,
+    "bound": 0.175943826497554,
+    "tail_max": 0.0001186256455213446,
+    "tail_mean": 1.7517745259750954e-05,
+    "tail_std": 3.266515308564006e-05,
+    "tail_max_bound_ratio": 0.0006742245402000152,
+    "tail_mean_bound_ratio": 9.956442126143306e-05,
+    "tail_nonzero_disturbances": [
+      13
+    ],
+    "max_objective_discrepancy": 0.0,
+    "max_plan_margin_discrepancy": 0.0,
+    "max_physical_transition_discrepancy": 0.0,
+    "noise_seed_verified": true,
+    "theorem_measurements_pass": true,
+    "required_endpoint_backup_pass": true
+  },
+  "frozen": {
+    "unchanged_files": 183,
+    "unexpected_changes": [],
+    "historical_figure_hash_match": {
+      "sim/figures/fig3_closed_loop_phase.pdf": true,
+      "sim/figures/fig3_closed_loop_phase.png": true,
+      "sim/figures/fig6_unicycle_corridor.pdf": true,
+      "sim/figures/fig6_unicycle_corridor.png": true
+    },
+    "restoration": {
+      "restored": [
+        "fig3_closed_loop_phase.pdf",
+        "fig3_closed_loop_phase.png"
+      ],
+      "method": "Replayed archived fourth-round trajectories in an isolated temporary directory. PNG matches historical bytes. PDF matches historical bytes after restoring its historical CreationDate metadata.",
+      "original_pdf_creation_date": "2026-12-07T21:20:12+08:00",
+      "figures": {
+        "fig3_closed_loop_phase.pdf": {
+          "sha256": "58f22cf2d5b45592ce5c7b94a0c69ae5f5233a6b47818725c541f997e07b0d6d",
+          "expected_sha256": "58f22cf2d5b45592ce5c7b94a0c69ae5f5233a6b47818725c541f997e07b0d6d",
+          "exact_historical_match": true
+        },
+        "fig3_closed_loop_phase.png": {
+          "sha256": "e65e705245f890714d17c12716d10455a70db70eb957e8e473baec7701f30f5f",
+          "expected_sha256": "e65e705245f890714d17c12716d10455a70db70eb957e8e473baec7701f30f5f",
+          "exact_historical_match": true
+        },
+        "fig6_unicycle_corridor.pdf": {
+          "sha256": "a3690fef183a6a39470ab558d2819708d073505af86648db16c21a9d1a6a51d6",
+          "expected_sha256": "a3690fef183a6a39470ab558d2819708d073505af86648db16c21a9d1a6a51d6",
+          "exact_historical_match": true
+        },
+        "fig6_unicycle_corridor.png": {
+          "sha256": "110b456b433e12dc260c94999bf7bfe1583f89289692eb8c788e6fd213e74609",
+          "expected_sha256": "110b456b433e12dc260c94999bf7bfe1583f89289692eb8c788e6fd213e74609",
+          "exact_historical_match": true
+        }
+      },
+      "fig6_written": false,
+      "frozen_tables_unchanged": {
+        "sim/results/coverage.json": true,
+        "sim/results/design_history.json": true,
+        "sim/results/design_parameters.json": true,
+        "sim/results/environment.json": true,
+        "sim/results/feedback_execution.json": true,
+        "sim/results/file_manifest.csv": true,
+        "sim/results/input_scan.csv": true,
+        "sim/results/oscillator_alpha05.csv": true,
+        "sim/results/oscillator_alpha10.csv": true,
+        "sim/results/oscillator_alpha15.csv": true,
+        "sim/results/oscillator_audit.json": true,
+        "sim/results/oscillator_feedback.csv": true,
+        "sim/results/oscillator_linear.csv": true,
+        "sim/results/oscillator_linear_audit.json": true,
+        "sim/results/oscillator_nominal.csv": true,
+        "sim/results/oscillator_proposed.csv": true,
+        "sim/results/oscillator_robust.csv": true,
+        "sim/results/oscillator_sample_counts.csv": true,
+        "sim/results/oscillator_uniform.csv": true,
+        "sim/results/performance.csv": true,
+        "sim/results/plotted_tube_envelopes.csv": true,
+        "sim/results/plotted_tube_slices.csv": true,
+        "sim/results/propagation.csv": true,
+        "sim/results/propagation_raw.csv": true,
+        "sim/results/representative_plans.csv": true,
+        "sim/results/round1_reference.json": true,
+        "sim/results/round3_execution.json": true,
+        "sim/results/round3_frozen.json": true,
+        "sim/results/round3_heading_pilot.csv": true,
+        "sim/results/round3_input_curves.csv": true,
+        "sim/results/round3_pilot.csv": true,
+        "sim/results/round3_regimes.csv": true,
+        "sim/results/round4_execution.json": true,
+        "sim/results/round4_frozen.json": true,
+        "sim/results/round4_oscillator_linear.csv": true,
+        "sim/results/round4_oscillator_nominal.csv": true,
+        "sim/results/round4_oscillator_proposed.csv": true,
+        "sim/results/round4_oscillator_robust.csv": true,
+        "sim/results/round4_performance.csv": true,
+        "sim/results/round4_pilot.csv": true,
+        "sim/results/round4_segments.csv": true,
+        "sim/results/round4_unicycle_linear.csv": true,
+        "sim/results/round4_unicycle_nominal.csv": true,
+        "sim/results/round4_unicycle_proposed.csv": true,
+        "sim/results/round4_unicycle_robust.csv": true,
+        "sim/results/sensitivity.csv": true,
+        "sim/results/serial_timing.csv": true,
+        "sim/results/solver_budget_comparison.csv": true,
+        "sim/results/solver_budget_oscillator_proposed.csv": true,
+        "sim/results/solver_budget_oscillator_robust.csv": true,
+        "sim/results/solver_budget_unicycle_proposed.csv": true,
+        "sim/results/solver_budget_unicycle_robust.csv": true,
+        "sim/results/stress.csv": true,
+        "sim/results/stress_design_search.csv": true,
+        "sim/results/stress_summary.json": true,
+        "sim/results/timing.json": true,
+        "sim/results/timing_oscillator_serial.csv": true,
+        "sim/results/timing_unicycle_serial.csv": true,
+        "sim/results/unicycle_audit.json": true,
+        "sim/results/unicycle_feedback.csv": true,
+        "sim/results/unicycle_linear.csv": true,
+        "sim/results/unicycle_linear_audit.json": true,
+        "sim/results/unicycle_nominal.csv": true,
+        "sim/results/unicycle_proposed.csv": true,
+        "sim/results/unicycle_robust.csv": true,
+        "sim/results/unicycle_sample_counts.csv": true,
+        "sim/results/unicycle_straight_certificate.csv": true,
+        "sim/results/unicycle_straight_certificate_audit.json": true,
+        "sim/results/unicycle_straight_certificate_sample_counts.csv": true,
+        "sim/results/verification.json": true
+      },
+      "excluded_authorized_update": [
+        "sim/results/figure_qa.json"
+      ],
+      "pass_all": true
+    }
+  },
+  "figure_qa": {
+    "pass_all": true,
+    "figures": {
+      "fig2_tube_propagation": {
+        "pdf_inches": [
+          7.100000169542101,
+          2.6500000423855252
+        ],
+        "png_pixels": [
+          2130,
+          795
+        ],
+        "embedded_truetype": 3,
+        "text_bounds_errors": 0
+      },
+      "fig4_lyapunov_backup": {
+        "pdf_inches": [
+          7.100000169542101,
+          2.6500000423855252
+        ],
+        "png_pixels": [
+          2130,
+          795
+        ],
+        "embedded_truetype": 3,
+        "text_bounds_errors": 0
+      }
+    }
+  }
+}

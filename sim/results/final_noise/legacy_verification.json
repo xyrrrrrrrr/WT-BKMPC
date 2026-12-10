@@ -1,0 +1,247 @@
+{
+  "gates": {
+    "Gate 1": "PASS",
+    "Gate 2": "PASS",
+    "Gate 3": "PASS",
+    "Gate 4": "PASS"
+  },
+  "targets": {
+    "round3_robot_proposed": true,
+    "round3_robot_robust": false,
+    "round3_robot_nominal": true,
+    "round3_robot_feedback": true,
+    "round3_robot_linear": false,
+    "oscillator_nominal_joint_window_target": true,
+    "oscillator_feedback_separation": true,
+    "oscillator_proposed_safety": true,
+    "oscillator_robust_separation": true,
+    "oscillator_uniform_cost_separation": true,
+    "oscillator_risk_stage_decreases": true,
+    "oscillator_risk_rmse_decreases": false,
+    "oscillator_multiple_regions": true,
+    "robot_cruise_SDP_and_screening": true,
+    "robot_S_bend_terminal": false,
+    "robot_straight_full_certificate": true,
+    "robot_nominal_joint_window_target": true,
+    "robot_proposed_safety": true,
+    "robot_proposed_outperforms_robust": true,
+    "robot_proposed_outperforms_linear": true,
+    "robot_proposed_outperforms_feedback": false,
+    "scp_budget": true
+  },
+  "offline": {
+    "oscillator": {
+      "min_contraction_eigenvalue": 0.004428806901748337,
+      "min_gain_eigenvalue": 0.15109535874557262,
+      "min_X_eigenvalue": 0.0,
+      "lmi": true,
+      "calibration_event": true,
+      "terminal_certified": true,
+      "rank": 7,
+      "condition": 104.57292415867089,
+      "formula_max_discrepancy": 2.7755575615628914e-17,
+      "recomputed_ed": 5.0703674704685926e-05,
+      "recomputed_zeta": 3.509853939672961e-05,
+      "actual_mean_error": 1.6194846592471825e-06,
+      "actual_W1_coupling": 3.3165560451206343e-06,
+      "recomputed_dmax": 0.00047856727131905663,
+      "recomputed_rinf": 0.19052966464175264,
+      "rho_eff": 0.7171653293332341,
+      "screening": 0.7175495948908487,
+      "recomputed_terminal_margins": {
+        "region": 0.13447030358170597,
+        "state": 0.030835634241981713,
+        "input": 0.20418664663394326
+      },
+      "reference_defect": 1.0630477778388876e-22,
+      "raw_histogram_center_error": 0.0,
+      "raw_histogram_CVaR_table_error": 0.0
+    },
+    "unicycle": {
+      "min_contraction_eigenvalue": 0.0007059055027956604,
+      "min_gain_eigenvalue": 0.4636431297752185,
+      "min_X_eigenvalue": 1.0000481703967015e-07,
+      "lmi": true,
+      "calibration_event": true,
+      "terminal_certified": false,
+      "rank": 4,
+      "condition": 15.68964299340935,
+      "formula_max_discrepancy": 0.0,
+      "recomputed_ed": 8.316963937081549e-06,
+      "recomputed_zeta": 5.894574726416983e-06,
+      "actual_mean_error": 6.056393980979345e-07,
+      "actual_W1_coupling": 1.2225095915793029e-06,
+      "recomputed_dmax": 0.005069025602677291,
+      "recomputed_rinf": 0.2824808724805547,
+      "rho_eff": 0.9360345187482035,
+      "screening": 0.972563237937146,
+      "recomputed_terminal_margins": {
+        "region": -0.8621945479518185,
+        "state": -0.8741945479518185,
+        "input": -1.948915838914441
+      },
+      "reference_defect": 0.00044671577640108495,
+      "raw_histogram_center_error": 0.0,
+      "raw_histogram_CVaR_table_error": 0.0
+    },
+    "straight": {
+      "min_contraction_eigenvalue": 0.001003783012496516,
+      "min_gain_eigenvalue": 0.6318022910469251,
+      "min_X_eigenvalue": 1.0338843161270638e-07,
+      "lmi": true,
+      "calibration_event": true,
+      "terminal_certified": true,
+      "rank": 4,
+      "condition": 35.48867204938381,
+      "formula_max_discrepancy": 1.0842021724855044e-19,
+      "recomputed_ed": 3.198832283492904e-07,
+      "recomputed_zeta": 2.2671441255449933e-07,
+      "actual_mean_error": 2.3293823003769498e-08,
+      "actual_W1_coupling": 4.701959967612999e-08,
+      "recomputed_dmax": 0.0005274242435736816,
+      "recomputed_rinf": 0.014770639041483619,
+      "rho_eff": 0.9304414511219836,
+      "screening": 0.9396987023555866,
+      "recomputed_terminal_margins": {
+        "region": 0.014754589012417128,
+        "state": 0.01425592530418894,
+        "input": 0.24489471931114742
+      },
+      "reference_defect": 1.792996763965527e-18,
+      "raw_histogram_center_error": 0.0,
+      "raw_histogram_CVaR_table_error": 0.0
+    }
+  },
+  "raw_rollout_rows": 17600,
+  "paired_disturbances_and_initial_states": true,
+  "common_physical_reference": true,
+  "metric_discrepancy": 0.0,
+  "successes": 997,
+  "clopper_pearson95": [
+    0.9912579767615217,
+    0.9993809000683505
+  ],
+  "strict_shrink_percent": 67.40530072023728,
+  "robust_cost_gap_pct": 6.137664385635655,
+  "robust_initial_gap_pp": 51.0,
+  "uniform_cost_gap_pct": 1.8365346164747498,
+  "risk_stage": [
+    0.24558863170568965,
+    0.23971170580804435,
+    0.23762804683438407,
+    0.2364493348968764
+  ],
+  "risk_rmse": [
+    0.4558439401361294,
+    0.45760876068564055,
+    0.45827086193826483,
+    0.45865636685133354
+  ],
+  "risk_drift_rmse": [
+    0.34522421984252605,
+    0.34598741851162623,
+    0.34631306315023014,
+    0.34651336141422984
+  ],
+  "largest_barycentric_reconstruction_error": 1.7554167342883506e-16,
+  "certified_rollout_checks": [
+    {
+      "name": "oscillator_proposed",
+      "max_J_increase": -8.422143119858919e-20,
+      "max_average_excess": -0.26501316056940294,
+      "zero_input_violations": true
+    },
+    {
+      "name": "unicycle_straight_certificate",
+      "max_J_increase": -5.430768781195586e-27,
+      "max_average_excess": -0.030803188256391185,
+      "zero_input_violations": true
+    }
+  ],
+  "frozen_hashes_verified": true,
+  "figure_qa_verified": true,
+  "oscillator_linear_feedback_max_control_difference": 0.7560521304027663,
+  "round4": {
+    "frozen_hashes_verified": true,
+    "cases": {
+      "oscillator": {
+        "proposed": true,
+        "nominal": true,
+        "robust": true,
+        "linear": true,
+        "linear_distinct_from_robust": true,
+        "terminal_anchor_certified": true,
+        "mid_phase_upper_wall_gap": {
+          "proposed": {
+            "min": -1.9804879702878253e-07,
+            "median": 5.676877914417844e-07
+          },
+          "robust": {
+            "min": -1.952613403188863e-07,
+            "median": 4.418927171956355e-06
+          }
+        }
+      },
+      "unicycle": {
+        "proposed": true,
+        "nominal": true,
+        "robust": true,
+        "linear": false,
+        "linear_distinct_from_robust": true,
+        "terminal_anchor_certified": false,
+        "mid_phase_upper_wall_gap": {
+          "proposed": {
+            "min": 0.006746143971976579,
+            "median": 0.01322883919101224
+          },
+          "robust": {
+            "min": 0.018901112171077677,
+            "median": 0.02531425604412437
+          }
+        }
+      }
+    }
+  },
+  "plotted_tube_envelopes": {
+    "oscillator": {
+      "proposed": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.9746903245909664e-07,
+        "middle_median_gap": 2.752704832409414e-07
+      },
+      "robust": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.8220810626967676e-07,
+        "middle_median_gap": 3.702309643804913e-06
+      }
+    },
+    "unicycle": {
+      "proposed": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.995715032399037e-07,
+        "middle_median_gap": -6.768104200693958e-08
+      },
+      "robust": {
+        "covered_steps": 24,
+        "middle_min_gap": -1.9925529486097826e-07,
+        "middle_median_gap": -1.639608504522272e-07
+      }
+    }
+  },
+  "solver_budget": {
+    "verified": true,
+    "rollouts_per_configuration": 100,
+    "configurations": 8
+  },
+  "historical_unmodified_verifier": {
+    "pass_all": false,
+    "exception": "Fourth-round frozen artifacts changed"
+  },
+  "allowed_historical_figure_hash_differences": [
+    "figures/fig2_tube_propagation.pdf",
+    "figures/fig2_tube_propagation.png",
+    "figures/fig4_lyapunov_backup.pdf",
+    "figures/fig4_lyapunov_backup.png"
+  ],
+  "nonfigure_historical_assets_verified": true
+}

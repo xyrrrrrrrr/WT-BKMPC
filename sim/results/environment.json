@@ -1,0 +1,30 @@
+{
+  "start_epoch": 1796639817.294069,
+  "end_epoch": 1796640267.6923032,
+  "simulation_s": 450.398234128952,
+  "cpu": "Intel(R) Core(TM) i7-14650HX",
+  "threads": 24,
+  "workers": 6,
+  "trials": 100,
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.8 | packaged by Anaconda, Inc. | (main, Dec 11 2024, 16:48:34) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.2.2",
+    "scipy": "1.18.1",
+    "cvxpy": "1.9.4",
+    "clarabel": "0.11.1",
+    "matplotlib": "3.10.0",
+    "sympy": "1.13.1"
+  },
+  "solvers": [
+    "CLARABEL",
+    "SCS",
+    "GLPK",
+    "GLPK_MI",
+    "CVXOPT",
+    "SCIPY",
+    "HIGHS",
+    "OSQP"
+  ],
+  "tex_sha256": "6f6846eaa54c70ed440da68d00b3b2c1c6964533b327a86f978b688fb73a192f"
+}

@@ -1,0 +1,23 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local review renders and experiment scratch space
+tmp/
+outputs/.audit_work/
+outputs/audit_previews/
+
+# Local manuscript/review drafts
+Watersstein_Tube_based_BKMPC*.pdf
+/WT_BKMPC.pdf
+/*.tex
+/reference.bib
+letter.pdf
+paper-preflight-report*.md
+pdf-review-*.md
+pdf-review-theory-experiments*.md
+theory-review-*.md
+output/pdf/
